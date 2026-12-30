@@ -1,0 +1,3 @@
+# Prova run state, local to each machine: the last-failed list, and run records and journals.
+.last-failed.json
+.prova/var/
