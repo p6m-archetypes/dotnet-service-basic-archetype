@@ -1,3 +1,7 @@
 # Prova run state, local to each machine: the last-failed list, and run records and journals.
 .last-failed.json
 .prova/var/
+
+# Generated LuaLS IDE config: `prova ide setup` rewrites it with absolute paths into this
+# machine's prova data dir, so it is never shared. (.prova/var/ ignores itself.)
+/.luarc.json
